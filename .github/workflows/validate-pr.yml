@@ -104,7 +104,7 @@ jobs:
           const lines = [
             '<!-- og-tools-validator -->',
             errors.length === 0
-              ? '### ✅ All opengadget / webi rules passed — ready for maintainer review!'
+              ? '### ✅ All opengadget rules passed — ready for maintainer review!'
               : '### ❌ Validation failed — please fix the issues below',
             '',
             `- **Validated tool(s):** ${validated.length ? validated.map((s) => `\`${s}\``).join(', ') : '_none_'}`,
