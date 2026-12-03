@@ -8,22 +8,22 @@
 [![Platform](https://img.shields.io/badge/platform-opengadget.dev-18181b?style=flat-square&logo=github)](https://github.com/TRUCE-and-PEACE/opengadget.dev)
 [![Zero Sudo](https://img.shields.io/badge/sudo-never%20required-2f7d14?style=flat-square)](#)
 
+</div>
+
 <br/>
 
 ```text
-   ┌─────────────────┐      ┌──────────────────┐      ┌──────────────────┐
-   │  Open PR with   │ ───► │  Auto-Validate   │ ───► │ Maintainer Merge │
-   │  <tool-slug>/   │      │  (Zero-Sudo CI)  │      │  (No Auto-Merge) │
-   └─────────────────┘      └──────────────────┘      └────────┬─────────┘
-                                                               │
-                                                               ▼
-                                                      ┌──────────────────┐
-                                                      │ Live on          │
-                                                      │ opengadget.dev   │
-                                                      └──────────────────┘
+  +-----------------+     +------------------+     +------------------+
+  |  Open PR with   | --> |  Auto-Validate   | --> | Maintainer Merge |
+  |  <tool-slug>/   |     |  (Zero-Sudo CI)  |     |  (No Auto-Merge) |
+  +-----------------+     +------------------+     +--------+---------+
+                                                            |
+                                                            v
+                                                   +------------------+
+                                                   |     Live on      |
+                                                   |  opengadget.dev  |
+                                                   +------------------+
 ```
-
-</div>
 
 ---
 
